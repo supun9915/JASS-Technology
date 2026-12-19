@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://supun9915.github.io/JASS-Technology/sitemap.xml
